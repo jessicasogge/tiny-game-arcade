@@ -442,10 +442,7 @@ button.cart:hover {
 /* ---------- Footer ---------- */
 
 .footer {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+  text-align: center;
   padding-top: 22px;
   border-top: 2px dashed var(--sign-edge);
   font-size: 16px;
